@@ -24,6 +24,10 @@ Wat is Vercel 🚀
 
 ***
 
+# [Figma slides 👨‍🏫]()
+
+***
+
 # Definition of Done ✅ 
 
 - [ ] Je hebt een tech-stack onderzocht op basis van User experience, Developer experience en Content management experience.
