@@ -16,9 +16,9 @@ Waarom dit handig is? Sommige frameworks zijn nou eenmaal iets beter voor het ma
 Astro probeert de Javascript in een project kwa complexiteit zo veel mogelijker te verminderen als er onnodige Javascript is geschreven word dit niet geladen en daarmee bereik je altijd een betere performance. Je kunt ook bijvoorbeeld eenvoudig componenten een prioriteit geven voor het laden en indien nodig gelijk of pas als het component visueel zichtbaar is wat nogmaals de performance van de website kan verbeteren (Progressive Enhancement).
 
 **Key Features** 🗝️ 
-- Static site generation, en van de sterke punten van Astro is de mogelijkheid om statische websites te genereren die supersnel laden. Voor een vacaturewebsite met veel vacatures en bureaupagina’s zorgt een statische site ervoor dat pagina’s razendsnel laden, zelfs als er duizenden vacatures zijn. Dit is erg belangrijk voor zowel de gebruikerservaring als voor SEO.
+- Static site generation, een van de sterke punten van Astro is de mogelijkheid om statische websites te genereren die supersnel laden. Voor een vacaturewebsite met veel vacatures en bureaupagina’s zorgt een statische site ervoor dat pagina’s razendsnel laden, zelfs als er duizenden vacatures zijn. Dit is erg belangrijk voor zowel de gebruikerservaring als voor SEO.
 
-- Partial Hydration, astro verzend alleen JavaScript naar de browser wanneer dat nodig is. Voor website betekent dit dat paginas zonder interactieve elementen geen onnodige JavaScript bevatten, wat zorgt voor een veel snellere laadtijd.
+- Partial Hydration, astro verzend alleen JavaScript naar de browser wanneer dat nodig is. Voor website betekent dit dat pagina;s zonder interactieve elementen geen onnodige JavaScript bevatten, wat zorgt voor een veel snellere laadtijd.
 
 - Supports Dynamic and Static Content, statische pagina’s kunnen vooraf gegenereerd worden, terwijl dynamische secties afhankelijk van de behoefte met server-side APIs worden geladen.
 
