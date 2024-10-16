@@ -1,0 +1,1 @@
+bij Static Site Generation worden de pagina's van een website van tevoren klaargemaakt en opgeslagen. Dit maakt de website sneller, stabieler, en vaak goedkoper, maar het is vooral geschikt voor websites die niet voortdurend verandere
