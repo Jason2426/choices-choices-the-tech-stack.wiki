@@ -28,6 +28,8 @@ Astro is nog vrij nieuwe en in snelle ontwikkeling, daarin tegen bestaan React, 
 
 Het gebruik van meerdere frameworks kan erg voordelig zijn kwa performance maar ook nadelig (kwa complexiteit) als bepaalde combinaties van frameworks verkeerd worden gemixt in een project kan dit resulteren in inconsistentie (onduidelijkheid) of onderhoudsproblemen. Het werken met meerdere frameworks binnen een project kan dus voor complexiteit zorgen maar ik geloof dat als het mixen van frameworks met genoeg aandacht word ingezet het super voordelig kan zijn voor onder andere de performance. Met aandacht bedoel ik een plan van aanpak en uitgebreide research over het mixen en daarnaast ook afspraken over consistentie. 
 
+Voor grote en erg complexe webapplicaties met veel interactie denk aan chatapplicaties en samenwerkingstools of dynamische functies kan Astro meer planning en strategie nodig hebben wat tijd kan kosten. In sommige gevallen presteren frameworks zoals Next.js of SvelteKit beter, vooral bij ingewikkelde state-management of real-time functionaliteiten.
+
 ### Directus 🐇 
 
 ### Vercel 
