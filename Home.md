@@ -4,14 +4,29 @@
 
 ## Astro 🧑‍🚀 
 
-### Wat is Astro 
+### Wat is Astro ❔ 
 Astro is een webframework voor het bouwen van contentgestuurde websites. Astro staat vooral bekend om het ontdekken van een nieuwe frontend-architectuur om de complexiteit van JavaScript te verminderen in vergelijking met andere frameworks. Als je een website nodig hebt die snel laadt en geweldige SEO heeft, dan is Astro een interessante optie om dus te overwegen. 
 
-### Voordelen 
+### Voordelen ✅ 
 
+Met Astro kun je websites bouwen die kwa performance super goed zijn mede door partial hydration en omdat Astro de javascript complexiteit probeert te verminderen, daarnaast maak je er ook tegelijkertijd een schaalbare (klaar voor uitbreiding) website van en ook eenvoudig te beheren door de flexibiliteit die het met zich meebrengt. Met Astro kun je bijvoorbeeld ook componenten bouwen en gebruiken in een ander framework zoals ReactJs, Svelte.kit of Vue.Js, dit zorgt ervoor dat je project flexibel is en uiteindelijk ook resulteert in een betere performance.
+
+Waarom dit handig is? Sommige frameworks zijn nou eenmaal iets beter voor het maken van bepaalde componenten zoals React.Js bij het maken van een filterfunctie of zoekfunctie. React is bijvoorbeeld een framework wat al best lang bestaat en goed is getest dus hiervoor kun je bepaalde bestaande libraries gebruiken. React is zoals veel dev's zeggen volwassener als vele andere site generators. 
+
+Astro probeert de Javascript in een project kwa complexiteit zo veel mogelijker te verminderen als er onnodige Javascript is geschreven word dit niet geladen en daarmee bereik je altijd een betere performance. Je kunt ook bijvoorbeeld eenvoudig componenten een prioriteit geven voor het laden en indien nodig gelijk of pas als het component visueel zichtbaar is wat nogmaals de performance van de website kan verbeteren (Progressive Enhancement).
+
+**Key Features** 🗝️ 
 - Static site generation, en van de sterke punten van Astro is de mogelijkheid om statische websites te genereren die supersnel laden. Voor een vacaturewebsite met veel vacatures en bureaupagina’s zorgt een statische site ervoor dat pagina’s razendsnel laden, zelfs als er duizenden vacatures zijn. Dit is erg belangrijk voor zowel de gebruikerservaring als voor SEO.
 
-Nadelen
+- Partial Hydration, astro verzend alleen JavaScript naar de browser wanneer dat nodig is. Voor website betekent dit dat paginas zonder interactieve elementen geen onnodige JavaScript bevatten, wat zorgt voor een veel snellere laadtijd.
+
+- Supports Dynamic and Static Content, statische pagina’s kunnen vooraf gegenereerd worden, terwijl dynamische secties afhankelijk van de behoefte met server-side APIs worden geladen.
+
+### Nadelen ❌ 
+
+Astro is nog vrij nieuwe en in snelle ontwikkeling, daarin tegen bestaan React, NextJs en VueJs bijvoorbeeld al wat langer en worden ze volwassener genoemd wat betekent dat er veel meer libraries beschikbaar zijn en dit ook vaak en goed getest is. Deze twee frameworks hebben ook een grotere community als Astro waardoor er misschien minder documentatie, tutorials of volledige oplossingen op het internet zijn te vinden. 
+
+Het gebruik van meerdere frameworks kan erg voordelig zijn kwa performance maar ook nadelig (kwa complexiteit) als bepaalde combinaties van frameworks verkeerd worden gemixt in een project kan dit resulteren in inconsistentie (onduidelijkheid) of onderhoudsproblemen. Het werken met meerdere frameworks binnen een project kan dus voor complexiteit zorgen maar ik geloof dat als het mixen van frameworks met genoeg aandacht word ingezet het super voordelig kan zijn voor onder andere de performance. Met aandacht bedoel ik een plan van aanpak en uitgebreide research over het mixen en daarnaast ook afspraken over consistentie. 
 
 ### Directus 🐇 
 
@@ -42,18 +57,4 @@ Wat is Vercel 🚀
 - [ ] Je presenteert jouw bevindingen aan een specialistisch publiek. Je gebruikt daarbij gepaste presentatiemiddelen.
 
 
-Met Astro kun je websites bouwen die kwa performance super goed zijn, daarnaast maak je er ook tegelijkertijd een schaalbare (klaar voor uitbreiding) website van en ook eenvoudig te beheren door de flexibiliteit die het brengt. Met Astro kun je bijvoorbeeld ook componenten bouwen en gebruiken in een ander framework zoals ReactJs, Svelte.kit of Vue.Js, dit zorgt voor veel flexibiliteit en uiteindelijk ook in een betere performance.
-
-**Waarom dit handig is?** Sommige frameworks zijn nou eenmaal iets beter voor het maken van bepaalde componenten zoals React.Js bij het maken van een filterfunctie of zoekfunctie. React is bijvoorbeeld een framework wat al best lang bestaat en goed is getest dus hiervoor kun je bepaalde bestaande libraries gebruiken. 
-
-Astro probeert de Javascript in een project zo veel mogelijker te verminderen als er onnodige Javascript is geschreven word dit niet geladen en daarmee bereik je altijd een betere perforamance. Je kunt bijvoorbeeld componenten een prioriteit geven voor het laden en indien nodig gelijk of pas als het component visueel zichtbaar is wat nogmaals de performance van de website kan verbeteren (Progressive Enhancement).
-
-Een paar key features : 
-
-- **Static site generation** Een van de sterke punten van Astro is de mogelijkheid om statische websites te genereren die supersnel laden. Voor een vacaturewebsite met veel vacatures en bureaupagina’s zorgt een statische site ervoor dat pagina’s razendsnel laden, zelfs als er duizenden vacatures zijn. Dit is essentieel voor zowel de gebruikerservaring als voor zoekmachineoptimalisatie (SEO)
-
-- **Partial Hydration**, astro verzend alleen JavaScript naar de browser wanneer dat nodig is. Voor een vacaturewebsite betekent dit dat paginas zonder interactieve elementen geen onnodige JavaScript bevatten, wat zorgt voor een veel snellere laadtijd.
   
-- **Fast Loading Times**, aangezien Astro supersnelle websites maakt, draagt dit direct bij aan een betere SEO-prestatie.
-  
-- **Supports Dynamic and Static Content**, statische pagina’s zoals 'Over ons' kunnen vooraf gegenereerd worden, terwijl dynamische secties zoals vacaturelijsten afhankelijk van de behoefte met server-side APIs worden geladen
