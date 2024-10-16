@@ -55,6 +55,12 @@ Als je dit eenmaal onder de knie hebt geloof ik dat Astro een erg krachtig frame
 
 ### Content Management eXperience 
 
+### DDA
+
+Voor de DDA vacaturesite is astro denk ik de juiste keuze omdat het geen interactief complexe website is, de meeste pagina's bevatten gewoon dynamische content en geen complexe interacties waardoor je dus goed kunt focussen op de performance en SEO. Er zijn wel bepaalde filters waarbij state management evt nodig is maar hiervoor zou je bijvoorbeeld het component kunnen bouwen in svelte.kit of een ander framework. 
+
+Directus ?
+
 ***
 
 # [Figma slides 👨‍🏫]()
