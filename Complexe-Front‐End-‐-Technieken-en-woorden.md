@@ -10,3 +10,13 @@ Bij Static Site Generation worden de pagina's van een website van tevoren klaarg
 Als je een website hebt die vaak verandert of veel afhankelijk is van real-time gegevens, zoals een sociale media-site of een webshop waar prijzen en voorraden constant wisselen, dan kan SSG minder handig zijn. In zulke gevallen zijn dynamische websites geschikter omdat ze direct kunnen reageren op veranderende gegevens.
 
 ***
+
+# Partial hydration 
+
+Partial hydration is een efficiëntere versie van hydratie, waarbij alleen bepaalde delen van de pagina (de "eilanden" of "islands") interactief worden gemaakt met JavaScript, terwijl de rest van de pagina statisch blijft.
+
+### Voordelen
+
+- Snellere laadtijden, omdat niet de hele pagina hoeft te worden gehydrateerd, wordt minder JavaScript geladen.
+- Beter voor prestaties, minder JavaScript betekent dat de website soepeler loopt, vooral op apparaten met minder rekenkracht.
+- Controle, ontwikkelaars kunnen precies bepalen welke onderdelen interactief moeten zijn, waardoor de website efficiënter wordt.
