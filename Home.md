@@ -2,6 +2,10 @@
 
 # Gekozen TechStack 🗼 
 
+###  Static Site generator : [Astro](https://astro.build/)
+###  Headless CMS : [Directus](https://directus.io/)
+###  Hosting & Deployment platform : [Vercel](https://vercel.com/home) 
+
 ## Astro 🧑‍🚀 
 
 ### Wat is Astro ❔ 
@@ -41,8 +45,13 @@ Wat is Vercel 🚀
 # Research 🔍 
 
 ### User eXperience
+Astro richt zich grotendeels op een goede/snelle performance en daarnaast ook een geoptimaliseerde SEO wat een van de standaard belangen is voor gebruikers. 
+
 
 ### Dev eXperience
+Voor developers kan Astro complex zijn vooral omdat het nog een vrij nieuwe framework is, je er verschillende frameworks in kunt gebruiken en de community nog vrij klein is vergeleken met React, Vue of Next, dit betekent dat er niet evenveel tutorials of klaar om te gebruiken oplossingen zijn zoals in React, Vue of Next. 
+
+Als je dit eenmaal onder de knie hebt geloof ik dat Astro een erg krachtig framework is maar hier zal ten alle tijden wat extra aandacht aan moeten besteed worden bijvoorbeeld bij het mixen van bepaalde frameworks in een project om inconsistentie en onderhoudsproblemen te voorkomen. Wanneer dit zorgvuldig word uitgevoerd en voor het juiste project (niet chatapplicaties of samenwerkingtools bvb) zal de performance en SEO van de website waarschijnlijk erg goed zijn vergeleken andere frameworks. 
 
 ### Content Management eXperience 
 
