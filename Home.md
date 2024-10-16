@@ -7,7 +7,9 @@
 ### Wat is Astro 
 Astro is een webframework voor het bouwen van contentgestuurde websites. Astro staat vooral bekend om het ontdekken van een nieuwe frontend-architectuur om de complexiteit van JavaScript te verminderen in vergelijking met andere frameworks. Als je een website nodig hebt die snel laadt en geweldige SEO heeft, dan is Astro een interessante optie om dus te overwegen. 
 
-Voordelen 
+### Voordelen 
+
+- Static site generation, en van de sterke punten van Astro is de mogelijkheid om statische websites te genereren die supersnel laden. Voor een vacaturewebsite met veel vacatures en bureaupagina’s zorgt een statische site ervoor dat pagina’s razendsnel laden, zelfs als er duizenden vacatures zijn. Dit is erg belangrijk voor zowel de gebruikerservaring als voor SEO.
 
 Nadelen
 
