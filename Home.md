@@ -36,6 +36,12 @@ Voor grote en erg complexe webapplicaties met veel interactie denk aan chatappli
 
 ### Directus 🐇 
 
+Directus is een Open Source Headless CMS wat een platform is dat helpt om data toegankelijk en beheersbaar te maken. 
+
+Een van de voordelen is dus dat Directus Open Source is en je volledige toegang krijgt tot de broncode wat bij Dato of Contentful niet het geval is waardoor je minder tot geen aanpassingen kunt doen naar eigen belang. Directus biedt dus flexibiliteit en aanpasbaarheid aan wat ideaal is voor projecten waar een custom datamodel voor nodig is. Omdat het Open source is vereist dit natuurlijk meer technische kennis wat niet iedereen heeft en misschien een nadeel kan zijn. 
+
+Daarnaast is de documentatie voor developers super goed en uitgebreid waardoor de het de complexiteit verminderd. Wel is de community nog minder kant-en-klare integraties heeft maar daar zijn ze nu nog mee bezig want ze zijn op dit moment in snelle ontwikkeling. 
+
 ### Vercel 
 
 Wat is Vercel 🚀 
