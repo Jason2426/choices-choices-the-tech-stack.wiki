@@ -9,6 +9,8 @@ Bij Static Site Generation worden de pagina's van een website van tevoren klaarg
 ### Nadeel ❌ 
 Als je een website hebt die vaak verandert of veel afhankelijk is van real-time gegevens, zoals een sociale media-site of een webshop waar prijzen en voorraden constant wisselen, dan kan SSG minder handig zijn. In zulke gevallen zijn dynamische websites geschikter omdat ze direct kunnen reageren op veranderende gegevens.
 
+Astro ondersteunt ook SSR, wat betekent dat dynamische inhoud (zoals de vacaturedata die uit je Directus API komt) op de server wordt verwerkt en als statische HTML naar de client wordt gestuurd. Hierdoor hoeft er geen JavaScript in de browser te draaien om de pagina-inhoud te genereren. Dit betekent dat zelfs dynamische inhoud statisch wordt weergegeven zonder de overhead van extra JavaScript.
+
 ***
 
 # Partial hydration 💧 
