@@ -40,7 +40,7 @@ Directus is een Open Source Headless CMS wat een platform is dat helpt om data t
 
 Een van de voordelen is dus dat Directus Open Source is en je volledige toegang krijgt tot de broncode wat bij Dato of Contentful niet het geval is waardoor je minder tot geen aanpassingen kunt doen naar eigen belang. Directus biedt dus flexibiliteit en aanpasbaarheid aan wat ideaal is voor projecten waar een custom datamodel voor nodig is. Omdat het Open source is vereist dit natuurlijk meer technische kennis wat niet iedereen heeft en misschien een nadeel kan zijn. 
 
-Daarnaast is de documentatie voor developers super goed en uitgebreid waardoor de het de complexiteit verminderd. Wel is de community nog minder kant-en-klare integraties heeft maar daar zijn ze nu nog mee bezig want ze zijn op dit moment in snelle ontwikkeling. 
+Daarnaast is de documentatie voor developers super goed en uitgebreid waardoor het de complexiteit deels verminderd. Wel is de community nog redelijk klein wat beteken dat er minder kant-en-klare integraties klaar staan op het internet.
 
 ### Vercel 
 
@@ -48,7 +48,7 @@ Wat is Vercel 🚀
 
 ***
 
-# Research 🔍 
+# Research eXperience 🔍 
 
 ### User eXperience
 Astro richt zich grotendeels op een goede/snelle performance en daarnaast ook een geoptimaliseerde SEO wat een van de standaard belangen is voor gebruikers. 
@@ -63,9 +63,9 @@ Als je dit eenmaal onder de knie hebt geloof ik dat Astro een erg krachtig frame
 
 ### DDA
 
-Voor de DDA vacaturesite is astro denk ik de juiste keuze omdat het geen interactief complexe website is, de meeste pagina's bevatten gewoon dynamische content en geen complexe interacties waardoor je dus goed kunt focussen op de performance en SEO. Er zijn wel bepaalde filters waarbij state management evt nodig is maar hiervoor zou je bijvoorbeeld het component kunnen bouwen in svelte.kit of een ander framework die hier beter mee om gaat als Astro.
+Voor de DDA vacaturesite is astro denk ik de juiste keuze omdat het geen zeer interactief complexe website is, de meeste pagina's bevatten gewoon dynamische content en geen complexe interacties waardoor je dus goed kunt focussen op de performance en SEO. Er zijn wel bepaalde filters waarbij state management evt nodig is maar hiervoor zou je bijvoorbeeld het component kunnen bouwen in svelte.kit of een ander framework die hier beter mee om gaat als Astro.
 
-Directus ?
+### Directus 
 
 ***
 
