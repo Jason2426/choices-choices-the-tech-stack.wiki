@@ -69,7 +69,7 @@ Voor de DDA vacaturesite is astro denk ik de juiste keuze omdat het geen zeer in
 
 ***
 
-# [Figma slides 👨‍🏫]()
+# [Figma slides 👨‍🏫](https://www.figma.com/slides/yPNh1kXq43iytQIbeiU9VW/TechStack?node-id=1-165&t=7nBdQMOGKqodmbxF-1)
 
 ***
 
